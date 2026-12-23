@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "messages": [
+    {
+      "id": "2026-12-first-message",
+      "date": "2026-12-23",
+      "title": "We have an inbox now",
+      "text": "Hey, this is the first message in here.\nWe'll use it to tell you what's new in the game, and sometimes there will be a gift with it.\nHere's a box to start with, have fun opening it.",
+      "reward": { "type": "boxes", "n": 1 }
+    }
+  ]
+}
